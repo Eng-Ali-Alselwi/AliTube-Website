@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AliTube | Search</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        span.text-muted {
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body dir="rtl">
+    
+    <div id="top-menu">
+        <div class="container-fluid">
+            <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+                <a href="index.html" class="navbar-brand"> عليتيوب </a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                                
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav mx-auto px-lg-0 ">
+                        <li class="nav-item mx-1 my-2">
+                            <a href="index.html" class="nav-link active"> الفيديوهات المقترحة </a>
+                        </li>
+                        <li class="nav-item mx-1 my-2">
+                            <a href="" class="nav-link">  المرفوعة حديثا </a>
+                        </li>
+                        <li class="nav-item mx-1 my-2">
+                            <a href="" class="nav-link"> الفيديوهات الرائجة </a>
+                        </li>
+                        <li class="nav-item mx-1">
+                            <a href="" class="nav-link bg-info text-white rounded d-inline-block p-2 my-2" data-toggle="modal" data-target="#loginModal"> تسجيل الدخول </a>
+                        </li>
+                    </ul>
+                    <form action="" class="d-flex my-2 pl-lg-0 pl-sm-5">
+                        <input type="text" name="" id="" class="form-control" placeholder="ابحث">
+                        <button class="btn btn-outline-info ml-2"> بحث </button>
+                    </form>
+                </div>
+            </nav>  
+        </div>
+    </div>  
+
+    <div class="login-modal">
+        <div class="modal fade" id="loginModal">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <p class="modal-title"> تسجيل الدخول </p>
+                        <button type="button" class="btn btn-close float-left" data-dismiss="modal" aria-label=" اغـــلاق ">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <form action="">
+                            <div class="form-group">
+                                <label for="email"> البريد الالكتروني </label>
+                                <input type="email" name="email" id="email" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="password"> كلمة المرور </label>
+                                <input type="password" name="password" id="password" class="form-control">
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer justify-content-between">
+                        <a href="" class="btn btn-outline-primary "> تسجيل </a>
+                        <a href="" class="btn btn-outline-secondary" data-toggle="modal" data-target="#registerModal"> انشاء حساب </a>
+                        <a href="" class="btn btn-outline-danger "> الغاء </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="register-modal">
+        <div class="modal fade" id="registerModal">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <p class="modal-title"> انشاء حساب </p>
+                        <button type="button" class="btn btn-close float-left" data-dismiss="modal" aria-label=" اغـــلاق ">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <form action="">
+                            <div class="form-group">
+                                <label for="name"> اسم المستخدم </label>
+                                <input type="text" name="name" id="name" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="email"> البريد الالكتروني </label>
+                                <input type="email" name="email" id="email" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="password"> كلمة المرور </label>
+                                <input type="password" name="password" id="password" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="password"> تأكيد كلمة المرور </label>
+                                <input type="password" name="password" id="password" class="form-control">
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer justify-content-between">
+                        <a href="" class="btn btn-outline-primary"> انشاء حساب </a>
+                        <a href="" class="btn btn-outline-danger "> الغاء </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="search mt-5 pt-5">
+        <div class="container">
+            <div class="header-search">
+                <span class="float-end"> حوالي 800 نتيجة </span>
+                <span class="float-left"> التصفية <i class="fa-solid fa-filter"></i> </span>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-sm-12 my-3">
+                    <p class="text-center"> تاريخ التحميل </p>
+                    <hr>
+                    <label for="hour" class="m-3 d-block">
+                        <input type="checkbox" name="" id="hour"> اخر ساعة
+                    </label>
+                    <label for="day" class="m-3 d-block">
+                        <input type="checkbox" name="" id="day"> اليوم 
+                    </label>
+                    <label for="week" class="m-3 d-block">
+                        <input type="checkbox" name="" id="week"> هذا الاسبوع 
+                    </label>
+                    <label for="month" class="m-3 d-block">
+                        <input type="checkbox" name="" id="month"> هذا الشهر 
+                    </label>
+                    <label for="year" class="m-3 d-block">
+                        <input type="checkbox" name="" id="year"> هذا العام 
+                    </label>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12 my-3">
+                    <p class="text-center"> النوع </p>
+                    <hr>
+                    <label for="video" class="m-3 d-block">
+                        <input type="checkbox" name="" id="video"> فيديو
+                    </label>
+                    <label for="channel" class="m-3 d-block">
+                        <input type="checkbox" name="" id="channel"> قناة 
+                    </label>
+                    <label for="viewList" class="m-3 d-block">
+                        <input type="checkbox" name="" id="viewList"> قائمة تشغيل
+                    </label>
+                    <label for="film" class="m-3 d-block">
+                        <input type="checkbox" name="" id="film"> فيلم
+                    </label>
+                    <label for="view" class="m-3 d-block">
+                        <input type="checkbox" name="" id="view"> عرض
+                    </label>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12 my-3">
+                    <p class="text-center"> التصنيــف بحســب </p>
+                    <hr>
+                    <label for="howConnect" class="m-3 d-block">
+                        <input type="checkbox" name="" id="howConnect"> مدى الصلة
+                    </label>
+                    <label for="downloadDate" class="m-3 d-block">
+                        <input type="checkbox" name="" id="downloadDate"> تاريخ التحميل 
+                    </label>
+                    <label for="viewCount" class="m-3 d-block">
+                        <input type="checkbox" name="" id="viewCount">  عدد المشاهدات
+                    </label>
+                    <label for="evaluation" class="m-3 d-block">
+                        <input type="checkbox" name="" id="evaluation"> التقييم
+                    </label>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12 my-3">
+                    <p class="text-center"> المدة </p>
+                    <hr>
+                    <label for="short" class="m-3 d-block">
+                        <input type="checkbox" name="" id="short"> أقل من خمس دقائق
+                    </label>
+                    <label for="long" class="m-3 d-block">
+                        <input type="checkbox" name="" id="long">  أكبر من خمس دقائق
+                    </label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="card my-3">
+            <div class="row p-0">
+                <div class="col-sm-12 col-md-4 col-lg-3 px-md-0">
+                    <img src="images/css.jpg" alt="" class="img-fluid">
+                </div>
+                <div class="col-sm-12 col-md-8 col-lg-9 px-md-0">
+                    <div class="card-body p-0 pt-2 pl-2">
+                        <a href="">
+                            <h6 class="card-title text-center text-md-left"> أفضل كورس CSS للمبتدئين </h6>
+                        </a>
+                        <p class="card-text text-muted px-sm-2 px-md-0 text-md-left text-sm-center">
+                            نتعرف في قائمة التشغيل هذه عن أهم الدرو في تنسيق واجهات المستخدم باستخدام مواضيع متقدمة في الـ CSS ومطلوبة في سوق العمل مثل Grid , Flex , Flexbox , Animation.
+                        </p>
+                        <div class="text-center pb-sm-2 pb-md-0">
+                            <span class="text-muted"> <i class="fa-solid fa-eye"></i> 3 الاف مشاهدة </span>
+                            <span class="text-muted ml-1"> <i class="fa-solid fa-clock"></i> قبل 9 أشهــر </span>
+                            <div  class="d-sm-inline-block py-sm-0 py-2">
+                                <img src="images/logo.jpg" alt="" width="30" class="rounded-circle img-fluid ml-sm-3">
+                                <a href="">
+                                    <span class="ml-1"> CSS للمبتدئين  </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card my-3">
+            <div class="row p-0">
+                <div class="col-sm-12 col-md-4 col-lg-3 px-md-0">
+                    <img src="images/flutter.jpg" alt="" class="img-fluid">
+                </div>
+                <div class="col-sm-12 col-md-8 col-lg-9 px-md-0">
+                    <div class="card-body p-0 pt-2 pl-2">
+                        <a href="">
+                            <h6 class="card-title text-center text-md-left"> أفضل كورس CSS للمبتدئين </h6>
+                        </a>
+                        <p class="card-text text-muted px-sm-2 px-md-0 text-md-left text-sm-center">
+                            نتعرف في قائمة التشغيل هذه عن أهم الدرو في تنسيق واجهات المستخدم باستخدام مواضيع متقدمة في الـ CSS ومطلوبة في سوق العمل مثل Grid , Flex , Flexbox , Animation.
+                        </p>
+                        <div class="text-center pb-sm-2 pb-md-0">
+                            <span class="text-muted"> <i class="fa-solid fa-eye"></i> 3 الاف مشاهدة </span>
+                            <span class="text-muted ml-1"> <i class="fa-solid fa-clock"></i> قبل 9 أشهــر </span>
+                            <div  class="d-sm-inline-block py-sm-0 py-2">
+                                <img src="images/logo.jpg" alt="" width="30" class="rounded-circle img-fluid ml-sm-3">
+                                <a href="">
+                                    <span class="ml-1"> CSS للمبتدئين  </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card my-3">
+            <div class="row p-0">
+                <div class="col-sm-12 col-md-4 col-lg-3 px-md-0">
+                    <img src="images/cook.jpg" alt="" class="img-fluid h-100">
+                </div>
+                <div class="col-sm-12 col-md-8 col-lg-9 px-md-0">
+                    <div class="card-body p-0 pt-2 pl-2">
+                        <a href="">
+                            <h6 class="card-title text-center text-md-left"> أفضل كورس CSS للمبتدئين </h6>
+                        </a>
+                        <p class="card-text text-muted px-sm-2 px-md-0 text-md-left text-sm-center">
+                            نتعرف في قائمة التشغيل هذه عن أهم الدرو في تنسيق واجهات المستخدم باستخدام مواضيع متقدمة في الـ CSS ومطلوبة في سوق العمل مثل Grid , Flex , Flexbox , Animation.
+                        </p>
+                        <div class="text-center pb-sm-2 pb-md-0">
+                            <span class="text-muted"> <i class="fa-solid fa-eye"></i> 3 الاف مشاهدة </span>
+                            <span class="text-muted ml-1"> <i class="fa-solid fa-clock"></i> قبل 9 أشهــر </span>
+                            <div  class="d-sm-inline-block py-sm-0 py-2">
+                                <img src="images/logo.jpg" alt="" width="30" class="rounded-circle img-fluid ml-sm-3">
+                                <a href="">
+                                    <span class="ml-1"> CSS للمبتدئين  </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card my-3">
+            <div class="row p-0">
+                <div class="col-sm-12 col-md-4 col-lg-3 px-md-0">
+                    <img src="images/network1.jpg" alt="" class="img-fluid">
+                </div>
+                <div class="col-sm-12 col-md-8 col-lg-9 px-md-0">
+                    <div class="card-body p-0 pt-2 pl-2">
+                        <a href="">
+                            <h6 class="card-title text-center text-md-left"> أفضل كورس CSS للمبتدئين </h6>
+                        </a>
+                        <p class="card-text text-muted px-sm-2 px-md-0 text-md-left text-sm-center">
+                            نتعرف في قائمة التشغيل هذه عن أهم الدرو في تنسيق واجهات المستخدم باستخدام مواضيع متقدمة في الـ CSS ومطلوبة في سوق العمل مثل Grid , Flex , Flexbox , Animation.
+                        </p>
+                        <div class="text-center pb-sm-2 pb-md-0">
+                            <span class="text-muted"> <i class="fa-solid fa-eye"></i> 3 الاف مشاهدة </span>
+                            <span class="text-muted ml-1"> <i class="fa-solid fa-clock"></i> قبل 9 أشهــر </span>
+                            <div  class="d-sm-inline-block py-sm-0 py-2">
+                                <img src="images/logo.jpg" alt="" width="30" class="rounded-circle img-fluid ml-sm-3">
+                                <a href="">
+                                    <span class="ml-1"> CSS للمبتدئين  </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/jquery.slim.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.js"></script>
+</body>
+</html>

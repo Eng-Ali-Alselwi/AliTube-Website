@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AliTube</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        .card-footer span {
+            font-size: 13px;
+        }
+        .channel span {
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body dir="rtl">
+    
+    <div id="top-menu">
+        <div class="container-fluid">
+            <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+                <a href="index.html" class="navbar-brand"> عليتيوب </a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                                
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav mx-auto px-lg-0 ">
+                        <li class="nav-item mx-1 my-2">
+                            <a href="index.html" class="nav-link active"> الفيديوهات المقترحة </a>
+                        </li>
+                        <li class="nav-item mx-1 my-2">
+                            <a href="" class="nav-link">  المرفوعة حديثا </a>
+                        </li>
+                        <li class="nav-item mx-1 my-2">
+                            <a href="" class="nav-link"> الفيديوهات الرائجة </a>
+                        </li>
+                        <li class="nav-item mx-1">
+                            <a href="" class="nav-link bg-info text-white rounded d-inline-block p-2 my-2" data-toggle="modal" data-target="#loginModal"> تسجيل الدخول </a>
+                        </li>
+                    </ul>
+                    <div action="" class="d-flex my-2 pl-lg-0 pl-sm-5">
+                        <input type="text" name="" id="" class="form-control" placeholder="ابحث">
+                        <button onclick="location.href='search.html'" class="btn btn-outline-info ml-2"> ابحث </button>
+                    </div>
+                </div>
+            </nav>  
+        </div>
+    </div>  
+
+    <div class="login-modal">
+        <div class="modal fade" id="loginModal">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <p class="modal-title"> تسجيل الدخول </p>
+                        <button type="button" class="btn btn-close float-left" data-dismiss="modal" aria-label=" اغـــلاق ">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <form action="">
+                            <div class="form-group">
+                                <label for="email"> البريد الالكتروني </label>
+                                <input type="email" name="email" id="email" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="password"> كلمة المرور </label>
+                                <input type="password" name="password" id="password" class="form-control">
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer justify-content-between">
+                        <a href="" class="btn btn-outline-primary "> تسجيل </a>
+                        <a href="" class="btn btn-outline-secondary" data-toggle="modal" data-target="#registerModal"> انشاء حساب </a>
+                        <a href="" class="btn btn-outline-danger "> الغاء </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="register-modal">
+        <div class="modal fade" id="registerModal">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <p class="modal-title"> انشاء حساب </p>
+                        <button type="button" class="btn btn-close float-left" data-dismiss="modal" aria-label=" اغـــلاق ">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <form action="">
+                            <div class="form-group">
+                                <label for="name"> اسم المستخدم </label>
+                                <input type="text" name="name" id="name" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="email"> البريد الالكتروني </label>
+                                <input type="email" name="email" id="email" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="password"> كلمة المرور </label>
+                                <input type="password" name="password" id="password" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="password"> تأكيد كلمة المرور </label>
+                                <input type="password" name="password" id="password" class="form-control">
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer justify-content-between">
+                        <a href="" class="btn btn-outline-primary"> انشاء حساب </a>
+                        <a href="" class="btn btn-outline-danger "> الغاء </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="suggested-videos mt-5">
+        <div class="container">
+            <h5 class="pt-5 pb-3 text-sm-center text-md-left"> الفيديوهات المقترحة </h5>
+            <div class="row">
+                <div class="col-lg-4 col-xl-3 col-md-6 col-sm-12 my-3">
+                    <div class="card">
+                        <img src="images/css.jpg" alt="" class="card-img-top img-thumbnai l">
+                        <div class="card-body p-2">
+                            <a href="">
+                                <p class="card-title"> تعلم CSS في ظرف 5 ساعات فقط </p>
+                            </a>
+                        </div>
+                        <div class="card-footer">
+                            <span class="text-muted"> <i class="fa-solid fa-eye"></i> 3 الاف مشاهدة </span>
+                            <br>
+                            <span class="text-muted"> <i class="fa-solid fa-clock"></i> قبل 9 أشهــر </span>
+                        </div>
+                        <div class="channel py-2">
+                            <a href="channel.html">
+                                <img src="images/logo.jpg" alt="" width="30" class="rounded-circle img-fluid ml-3">
+                                <span class="ml-1"> تصميم مواقع الويب </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-xl-3 col-md-6 col-sm-12 my-3">
+                    <div class="card">
+                        <img src="images/css1.jpg" alt="" class="card-img-top img-thumbnai l">
+                        <div class="card-body p-2">
+                            <a href="">
+                                <p class="card-title"> أفضل كورس CSS للمبتدئين </p>
+                            </a>
+                        </div>
+                        <div class="card-footer">
+                            <span class="text-muted"> <i class="fa-solid fa-eye"></i> 3 الاف مشاهدة </span>
+                            <br>
+                            <span class="text-muted"> <i class="fa-solid fa-clock"></i> قبل 3 أشهــر </span>
+                        </div>
+                        <div class="channel py-2">
+                            <a href="channel.html">
+                                <img src="images/logo.jpg" alt="" width="30" class="rounded-circle img-fluid ml-3">
+                                <span class="ml-1"> تعلم CSS </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-xl-3 col-md-6 col-sm-12 my-3">
+                    <div class="card">
+                        <img src="images/flutter.jpg" alt="" class="card-img-top img-thumbnai l">
+                        <div class="card-body p-2">
+                            <a href="">
+                                <p class="card-title"> تعلم Flutter في 5 ساعات فقط </p>
+                            </a>
+                        </div>
+                        <div class="card-footer">
+                            <span class="text-muted"> <i class="fa-solid fa-eye"></i> 3 الاف مشاهدة </span>
+                            <br>
+                            <span class="text-muted"> <i class="fa-solid fa-clock"></i> قبل 9 أشهــر </span>
+                        </div>
+                        <div class="channel p-2">
+                            <a href="channel.html">
+                                <img src="images/logo.jpg" alt="" width="30" class="rounded-circle img-fluid ">
+                                <span class="ml-1"> تطوير تطبيقات الاندرويد </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-xl-3 col-md-6 col-sm-12 my-3">
+                    <div class="card">
+                        <img src="images/network.jpg" alt="" class="card-img-top img-thumbnai l">
+                        <div class="card-body p-2">
+                            <a href="">
+                                <p class="card-title"> تعلم أساسيات الشبكات في 5 ساعات فقط </p>
+                            </a>
+                        </div>
+                        <div class="card-footer">
+                            <span class="text-muted"> <i class="fa-solid fa-eye"></i> 3 الاف مشاهدة </span>
+                            <br>
+                            <span class="text-muted"> <i class="fa-solid fa-clock"></i> قبل 9 أشهــر </span>
+                        </div>
+                        <div class="channel py-2">
+                            <a href="channel.html">
+                                <img src="images/logo.jpg" alt="" width="30" class="rounded-circle img-fluid ml-3">
+                                <span class="ml-1"> شبكات </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-xl-3 col-md-6 col-sm-12 my-3">
+                    <div class="card">
+                        <img src="images/network1.jpg" alt="" class="card-img-top img-thumbnai l">
+                        <div class="card-body p-2">
+                            <a href="">
+                                <p class="card-title"> أساسيات الشبكات </p>
+                            </a>
+                        </div>
+                        <div class="card-footer">
+                            <span class="text-muted"> <i class="fa-solid fa-eye"></i> 3 الاف مشاهدة </span>
+                            <br>
+                            <span class="text-muted"> <i class="fa-solid fa-clock"></i> قبل 9 أشهــر </span>
+                        </div>
+                        <div class="channel py-2">
+                            <a href="channel.html">
+                                <img src="images/logo.jpg" alt="" width="30" class="rounded-circle img-fluid ml-3">
+                                <span class="ml-1"> تصميم مواقع الويب </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-xl-3 col-md-6 col-sm-12 my-3">
+                    <div class="card">
+                        <img src="images/cook.jpg" alt="" class="card-img-top img-thumbnai l">
+                        <div class="card-body p-2">
+                            <a href="">
+                                <p class="card-title"> تعلم طبخ الكبسة اليمني </p>
+                            </a>
+                        </div>
+                        <div class="card-footer">
+                            <span class="text-muted"> <i class="fa-solid fa-eye"></i> 3 الاف مشاهدة </span>
+                            <br>
+                            <span class="text-muted"> <i class="fa-solid fa-clock"></i> قبل 9 أشهــر </span>
+                        </div>
+                        <div class="channel py-2">
+                            <a href="channel.html">
+                                <img src="images/logo.jpg" alt="" width="30" class="rounded-circle img-fluid ml-3">
+                                <span class="ml-1"> الشيف بوراك </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-xl-3 col-md-6 col-sm-12 my-3">
+                    <div class="card">
+                        <img src="images/youtube.jpg" alt="" class="card-img-top img-thumbnai l">
+                        <div class="card-body p-2">
+                            <a href="">
+                                <p class="card-title"> قنوات يوتيوب تغنيك عن قراءة الاف الكتب </p>
+                            </a>
+                        </div>
+                        <div class="card-footer">
+                            <span class="text-muted"> <i class="fa-solid fa-eye"></i> 3 الاف مشاهدة </span>
+                            <br>
+                            <span class="text-muted"> <i class="fa-solid fa-clock"></i> قبل 9 أشهــر </span>
+                        </div>
+                        <div class="channel py-2">
+                            <a href="channel.html">
+                                <img src="images/logo.jpg" alt="" width="30" class="rounded-circle img-fluid ml-3">
+                                <span class="ml-1"> يوتيوب </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-xl-3 col-md-6 col-sm-12 my-3">
+                    <div class="card">
+                        <img src="images/css.jpg" alt="" class="card-img-top img-thumbnai l">
+                        <div class="card-body p-2">
+                            <a href="">
+                                <p class="card-title"> قنوات يوتيوب تغنيك عن قراءة الاف الكتب </p>
+                            </a>
+                        </div>
+                        <div class="card-footer">
+                            <span class="text-muted"> <i class="fa-solid fa-eye"></i> 3 الاف مشاهدة </span>
+                            <br>
+                            <span class="text-muted"> <i class="fa-solid fa-clock"></i> قبل 9 أشهــر </span>
+                        </div>
+                        <div class="channel py-2">
+                            <a href="channel.html">
+                                <img src="images/logo.jpg" alt="" width="30" class="rounded-circle img-fluid ml-3">
+                                <span class="ml-1"> يوتيوب </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-xl-3 col-md-6 col-sm-12 my-3">
+                    <div class="card">
+                        <img src="images/flutter1.jpg" alt="" class="card-img-top img-thumbnai l">
+                        <div class="card-body p-2">
+                            <a href="">
+                                <p class="card-title"> أفضل كورس Flutter للمبتدئين </p>
+                            </a>
+                        </div>
+                        <div class="card-footer">
+                            <span class="text-muted"> <i class="fa-solid fa-eye"></i> 3 الاف مشاهدة </span>
+                            <br>
+                            <span class="text-muted"> <i class="fa-solid fa-clock"></i> قبل 9 أشهــر </span>
+                        </div>
+                        <div class="channel py-2">
+                            <a href="channel.html">
+                                <img src="images/logo.jpg" alt="" width="30" class="rounded-circle img-fluid ml-3">
+                                <span class="ml-1"> فلاتر للمبتدئين </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-xl-3 col-md-6 col-sm-12 my-3">
+                    <div class="card">
+                        <img src="images/cook1.jpg" alt="" class="card-img-top img-thumbnai l">
+                        <div class="card-body p-2">
+                            <a href="">
+                                <p class="card-title"> الشيف بوراك لتعليم كل انواع الطبخات  </p>
+                            </a>
+                        </div>
+                        <div class="card-footer">
+                            <span class="text-muted"> <i class="fa-solid fa-eye"></i> 3 الاف مشاهدة </span>
+                            <br>
+                            <span class="text-muted"> <i class="fa-solid fa-clock"></i> قبل 9 أشهــر </span>
+                        </div>
+                        <div class="channel py-2">
+                            <a href="channel.html">
+                                <img src="images/logo.jpg" alt="" width="30" class="rounded-circle img-fluid ml-3">
+                                <span class="ml-1"> الشيف بوراك </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/jquery.slim.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.js"></script>
+</body>
+</html>
